@@ -89,5 +89,3 @@ The app follows the **MVVM Pattern**:
 ## 📞 Contact
 
 For any queries or suggestions, please feel free to reach out.
-
-**Project Link**: [https://github.com/harinandanmv/news-viewer-app](https://github.com/harinandanmv/news-viewer-app)
