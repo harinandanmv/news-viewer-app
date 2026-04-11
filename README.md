@@ -44,7 +44,7 @@ A premium, modern Android application designed for exploring global news with ea
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/harinandanmv/newsviewer-app.git
+   git clone https://github.com/harinandanmv/news-viewer-app.git
    ```
 
 2. **Open the project** in Android Studio.
@@ -90,4 +90,4 @@ The app follows the **MVVM Pattern**:
 
 For any queries or suggestions, please feel free to reach out.
 
-**Project Link**: [https://github.com/harinandanmv/newsviewer-app.git](https://github.com/harinandanmv/newsviewer-app)
+**Project Link**: [https://github.com/harinandanmv/news-viewer-app](https://github.com/harinandanmv/news-viewer-app)
